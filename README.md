@@ -1,16 +1,9 @@
-![Sunny (Jialiang Sun) · Enzyme and Protein Engineering](./assets/sunny.svg)
+![Sunny · Jialiang Sun — Enzyme and Protein Engineering](./assets/solar-fold.svg)
 
-I'm **Jialiang Sun**, also known as **Sunny**. I work on **enzyme and protein engineering**. I use computational chemistry, develop AI agents, and explore how world models can help us understand protein behavior.
+I use **computational chemistry** to study enzymes, build **AI agents** for research, and explore **world models** for protein engineering.
 
-## [EnvTolDB](https://jialiangsun873-pixel.github.io/EnvtolDB/)
+[![EnvTolDB — 309 species, 921,600 protein sequences and 967,054 experimental measurements](./assets/envtoldb.svg)](https://jialiangsun873-pixel.github.io/EnvtolDB/)
 
-What keeps an enzyme working in a hot spring or a salt lake? I maintain the **Environment-Tolerant Proteome Database** to help researchers connect protein sequences and structures with experimental evidence.
+What keeps an enzyme working in a hot spring or a salt lake? I maintain [**EnvTolDB**](https://jialiangsun873-pixel.github.io/EnvtolDB/), the Environment-Tolerant Proteome Database, to connect protein sequences and structures with experimental evidence.
 
-**309** species · **921,600** protein sequences · **967,054** experimental measurements<br>
-[Release v3.9.2](https://jialiangsun873-pixel.github.io/EnvtolDB/resources/releases/) · [Source code](https://github.com/jialiangsun873-pixel/EnvtolDB)
-
-### Explore the data
-
-- [Browse species by environment](https://jialiangsun873-pixel.github.io/EnvtolDB/database/species/) — from heat-loving microbes to salt-tolerant organisms.
-- [Explore ice-binding proteins](https://jialiangsun873-pixel.github.io/EnvtolDB/collections/afp-ibp/) — see which proteins have direct experimental evidence.
-- [Read the measurement guide](https://jialiangsun873-pixel.github.io/EnvtolDB/research/measurements/) — check how assay conditions affect comparisons.
+[Browse species](https://jialiangsun873-pixel.github.io/EnvtolDB/database/species/) · [Ice-binding proteins](https://jialiangsun873-pixel.github.io/EnvtolDB/collections/afp-ibp/) · [Assay guide](https://jialiangsun873-pixel.github.io/EnvtolDB/research/measurements/) · [Releases](https://jialiangsun873-pixel.github.io/EnvtolDB/resources/releases/) · [Code](https://github.com/jialiangsun873-pixel/EnvtolDB)
