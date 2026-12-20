@@ -1,5 +1,6 @@
-<a href="https://jialiangsun873-pixel.github.io/EnvtolDB/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/continuum-mobile-still.svg"><source media="(max-width: 600px)" srcset="./assets/continuum-mobile.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/continuum-still.svg"><img alt="Sunny (Jialiang Sun) · Enzyme and protein engineering · Computational chemistry, AI agents and world models · EnvTolDB v3.9.2 — 309 species, 921,600 protein sequences and 967,054 experimental measurements" src="./assets/continuum.svg" width="1200"></picture></a>
-
-What keeps an enzyme working in a hot spring or a salt lake? I maintain [**EnvTolDB**](https://jialiangsun873-pixel.github.io/EnvtolDB/) so researchers can compare protein sequences, structures and experimental measurements across environments.
-
-[Browse species](https://jialiangsun873-pixel.github.io/EnvtolDB/database/species/) · [Ice-binding proteins](https://jialiangsun873-pixel.github.io/EnvtolDB/collections/afp-ibp/) · [Assay guide](https://jialiangsun873-pixel.github.io/EnvtolDB/research/measurements/) · [v3.9.2](https://jialiangsun873-pixel.github.io/EnvtolDB/resources/releases/) · [Code](https://github.com/jialiangsun873-pixel/EnvtolDB)
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sunny-fields-mobile-still.svg">
+  <source media="(max-width: 600px)" srcset="./assets/sunny-fields-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunny-fields-still.svg">
+  <img alt="Sunny (Jialiang Sun) · Enzyme and protein engineering · Computational chemistry, AI agent development and world models" src="./assets/sunny-fields.svg" width="1200">
+</picture>
