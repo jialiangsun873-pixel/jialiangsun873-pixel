@@ -1,4 +1,4 @@
-![Sunny (Jialiang Sun) · Enzyme and Protein Engineering](./assets/horizon.svg)
+![Sunny (Jialiang Sun) · Enzyme and Protein Engineering](./assets/sunny.svg)
 
 I'm **Jialiang Sun**, also known as **Sunny**. I work on **enzyme and protein engineering**. I use computational chemistry, develop AI agents, and explore how world models can help us understand protein behavior.
 
