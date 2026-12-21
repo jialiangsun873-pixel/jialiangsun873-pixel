@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="180" viewBox="0 0 876 180" stroke-linecap="round" stroke-linejoin="round">
+<title>Research areas</title>
+<style>
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#4c5e6c;font-size:16px}
+ .name{font-size:17.5px;font-weight:600;letter-spacing:-.45px;fill:#172c38}
+ .rule{stroke:#94aab6;stroke-opacity:.36;stroke-width:1}
+ @media(prefers-color-scheme:dark){text{fill:#b6c4ce}.name{fill:#e5eef4}.rule{stroke:#7999aa}}
+ </style>
+<g transform="translate(68 9)"><defs>
+<radialGradient id="motionbead" cx=".28" cy=".22" r=".88"><stop stop-color="#8cdbcd"/><stop offset=".5" stop-color="#299e9c"/><stop offset="1" stop-color="#136379"/></radialGradient>
+<radialGradient id="motionsmall" cx=".3" cy=".22" r=".9"><stop stop-color="#98bcce"/><stop offset="1" stop-color="#236c80"/></radialGradient>
+</defs>
+<path d="M32.82 20.33L45.15 38.55" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M45.15 38.55L65.65 33.79" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M45.15 38.55L36.68 52.31" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M65.65 33.79L77.22 48.63" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M77.22 48.63L97.98 47.14" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M97.98 47.14L107.3 29.87" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M107.3 29.87L94.93 14.36" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M94.93 14.36L74.57 13.95" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M74.57 13.95L65.65 33.79" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M97.98 47.14L117.1 61.05" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<path d="M107.3 29.87L125.5 24.99" fill="none" stroke="#246578" stroke-width="3" opacity="0.77"></path>
+<circle cx="32.82" cy="20.33" r="4.25" fill="url(#motionsmall)"></circle>
+<circle cx="45.15" cy="38.55" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="65.65" cy="33.79" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="77.22" cy="48.63" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="97.98" cy="47.14" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="107.3" cy="29.87" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="94.93" cy="14.36" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="74.57" cy="13.95" r="6.35" fill="url(#motionbead)"></circle>
+<circle cx="117.1" cy="61.05" r="4.25" fill="url(#motionsmall)"></circle>
+<circle cx="125.5" cy="24.99" r="4.25" fill="url(#motionsmall)"></circle>
+<circle cx="36.68" cy="52.31" r="4.25" fill="url(#motionsmall)"></circle>
+</g>
+<text text-anchor="middle" class="name" x="146" y="112">Computational chemistry</text>
+<text text-anchor="middle" x="146" y="140">Molecular dynamics (MD)</text>
+<text text-anchor="middle" x="146" y="162">simulations of enzymes</text>
+<path class="rule" d="M292 19V170"/>
+<g transform="translate(360 9)"><defs>
+<radialGradient id="agentbead" cx=".28" cy=".22" r=".88"><stop stop-color="#8cdbcd"/><stop offset=".5" stop-color="#299e9c"/><stop offset="1" stop-color="#136379"/></radialGradient>
+<radialGradient id="agentsmall" cx=".3" cy=".22" r=".9"><stop stop-color="#98bcce"/><stop offset="1" stop-color="#236c80"/></radialGradient>
+</defs>
+<path d="M48 35C82 35 74 11 108 11" fill="none" stroke="#339f9e" stroke-width="1.7" opacity="0.54"></path>
+
+<path d="M48 35C82 35 74 35 108 35" fill="none" stroke="#339f9e" stroke-width="1.7" opacity="0.54"></path>
+
+<path d="M48 35C82 35 74 59 108 59" fill="none" stroke="#339f9e" stroke-width="1.7" opacity="0.54"></path>
+
+<path d="M42 16 59 25.5V44.5L42 54 25 44.5V25.5Z" stroke="#188989" stroke-width="2" fill="#309d9b" fill-opacity=".12"/>
+<circle cx="42" cy="35" r="9" fill="url(#agentbead)"></circle>
+<circle cx="42" cy="35" r="2.6" fill="#e0fffc"></circle>
+<path d="M108 5L115 11L108 17M118 17H128" fill="none" stroke="#188989" stroke-width="2.6" opacity="1"></path>
+<path d="M108 30C108 25 128 25 128 30V40C128 45 108 45 108 40ZM108 30C108 35 128 35 128 30M108 35C108 40 128 40 128 35" fill="none" stroke="#188989" stroke-width="1.9" opacity="1"></path>
+<path d="M111 51H125V67H111ZM115 56H121M115 61H120" fill="none" stroke="#188989" stroke-width="1.9" opacity="1"></path>
+</g>
+<text text-anchor="middle" class="name" x="438" y="112">AI agent development</text>
+<text text-anchor="middle" x="438" y="140">Building agents that use tools</text>
+<text text-anchor="middle" x="438" y="162">for protein research</text>
+<path class="rule" d="M584 19V170"/>
+<g transform="translate(652 9)"><defs>
+<radialGradient id="networkbead" cx=".28" cy=".22" r=".88"><stop stop-color="#8cdbcd"/><stop offset=".5" stop-color="#299e9c"/><stop offset="1" stop-color="#136379"/></radialGradient>
+<radialGradient id="networksmall" cx=".3" cy=".22" r=".9"><stop stop-color="#98bcce"/><stop offset="1" stop-color="#236c80"/></radialGradient>
+</defs>
+<path d="M29 22L62 9" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 22L62 22" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 22L62 35" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 22L62 48" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 22L62 61" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 35L62 9" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 35L62 22" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 35L62 35" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 35L62 48" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 35L62 61" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 48L62 9" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 48L62 22" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 48L62 35" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 48L62 48" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 48L62 61" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 9L95 15.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 9L95 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 9L95 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 9L95 54.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 22L95 15.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 22L95 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 22L95 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 22L95 54.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 35L95 15.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 35L95 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 35L95 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 35L95 54.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 48L95 15.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 48L95 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 48L95 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 48L95 54.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 61L95 15.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 61L95 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 61L95 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M62 61L95 54.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 15.5L128 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 15.5L128 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 28.5L128 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 28.5L128 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 41.5L128 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 41.5L128 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 54.5L128 28.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M95 54.5L128 41.5" fill="none" stroke="#339f9e" stroke-width="1.1" opacity="0.34"></path>
+<path d="M29 22L62 35L95 15.5L128 41.5" fill="none" stroke="#188989" stroke-width="1.65" opacity="0.62"></path>
+
+<path d="M29 48L62 48L95 41.5L128 28.5" fill="none" stroke="#188989" stroke-width="1.65" opacity="0.62"></path>
+
+<path d="M29 35L62 22L95 54.5L128 41.5" fill="none" stroke="#188989" stroke-width="1.65" opacity="0.62"></path>
+
+<circle cx="29" cy="22" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="29" cy="35" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="29" cy="48" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="62" cy="9" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="62" cy="22" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="62" cy="35" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="62" cy="48" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="62" cy="61" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="95" cy="15.5" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="95" cy="28.5" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="95" cy="41.5" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="95" cy="54.5" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="128" cy="28.5" r="4.35" fill="url(#networkbead)"></circle>
+<circle cx="128" cy="41.5" r="4.35" fill="url(#networkbead)"></circle>
+</g>
+<text text-anchor="middle" class="name" x="730" y="112">Machine learning &amp; deep learning</text>
+<text text-anchor="middle" x="730" y="140">Linking protein sequences</text>
+<text text-anchor="middle" x="730" y="162">to structure and function</text>
+</svg>
